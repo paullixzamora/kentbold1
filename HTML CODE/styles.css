@@ -1,0 +1,22 @@
+h1 {
+  text-align: center;
+  color: rgb(255, 255, 255);
+  bold: true;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+}
+
+button {
+  background-color: #e49036;
+  color: white;
+  border: 2px solid rgb(0, 0, 0);
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+
+}
